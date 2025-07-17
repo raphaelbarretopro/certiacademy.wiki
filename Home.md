@@ -52,18 +52,36 @@ O CertiAcademy foi projetado para ser modular e escalável. A estrutura do proje
 4. Não é necessário instalar nada ou rodar servidor web.
 
 ## Estrutura do Projeto
+
+Abaixo está a estrutura completa do projeto, incluindo todos os diretórios e arquivos presentes:
+
 ```
 certiacademy/
-├── assets/
-│   ├── css/                # Arquivos de estilo CSS
-│   └── imagens/            # Ícones e imagens de redes sociais
-├── img/                    # Imagens de questões e exemplos
-├── index.html              # Página principal (HTML + CSS)
-├── wiki/                   # Documentação adicional
-│   └── Introducao.md       # Esta wiki
-├── README.md               # LEIAME resumido
-└── ...                     # Outros arquivos e páginas
+├── AI-900/
+├── AZ-900/
+├── SC-900/
+├── DP-900/
+├── MS-900/
+├── PL-900/
+├── imagens/
+│   └── certiacademy_logo.svg
+├── css/ 
+├── wiki/
+│   └── Introducao.md
+├── index.html
+├── LICENSE
+└── README.md
 ```
+
+- **.github/**: Configurações e templates para GitHub.
+- **AI-900/**, **AZ-900/**, **DP-900/**, **MS-900/**, **PL-900/**, **SC-900/**: Diretórios para diferentes certificações Microsoft, contendo os simulados correspondentes.
+- **css/**: Arquivos de estilo CSS para diferentes partes do site.
+- **imagens/**: Ícones e logos em SVG para redes sociais e marca.
+- **wiki/**: Documentação adicional do projeto.
+- **.gitattributes**: Configurações de atributos do Git.
+- **index.html**: Página principal estática do projeto.
+- **LICENSE**: Licença do projeto.
+- **README.md**: LEIAME resumido para visão rápida.
 
 ## Tecnologias Utilizadas
 - **HTML5**: Estruturação do conteúdo.
